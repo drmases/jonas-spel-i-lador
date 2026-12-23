@@ -9,7 +9,7 @@
 // editing one would silently write to the other. Ids are assigned once and
 // must be preserved whenever this file is regenerated.
 
-window.GAMES_VERSION = 'v58';
+window.GAMES_VERSION = 'v59';
 
 window.BOXES = [
   {id:"A", status:"full", förråd:"Kap 13"},
@@ -248,7 +248,7 @@ window.GAMES = [
   {id:"g205", ean:"11412380", namn:"Stronghold", låda:"Q", värde:1},
   {id:"g206", ean:"810558018361", namn:"Horrified", låda:"P", värde:1},
   {id:"g207", ean:"7350065323525", namn:"Azul", låda:"Q", värde:1},
-  {id:"g208", ean:null, namn:"Rising Sun", låda:"Garderob", värde:3},
+  {id:"g208", ean:null, namn:"Rising Sun", låda:"Y", värde:3},
   {id:"g209", ean:null, namn:"Bandu", låda:"T", värde:2},
   {id:"g210", ean:null, namn:"Carson City", låda:"Garderob", värde:2},
   {id:"g211", ean:null, namn:"Barrage", låda:"Garderob", värde:2},

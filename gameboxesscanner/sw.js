@@ -1,8 +1,8 @@
-const CACHE = 'gameboxesscanner-v58';
+const CACHE = 'gameboxesscanner-v59';
 const ASSETS = [
   '/gameboxesscanner/',
   '/gameboxesscanner/index.html',
-  '/gameboxesscanner/games.js?v=58',
+  '/gameboxesscanner/games.js?v=59',
   '/gameboxesscanner/manifest.json',
   'https://unpkg.com/html5-qrcode@2.3.8/html5-qrcode.min.js',
 ];
